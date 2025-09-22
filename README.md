@@ -1,4 +1,4 @@
-# Merkle Tree Root Computation in Rust 🌳
+# Merkle Tree Root Computation in Rust 
 
 Merkle trees are a foundational data structure in cryptography, blockchain, and distributed systems. They allow efficient and secure verification of data integrity. In this project, we implement a **Merkle tree root computation in Rust** using **SHA3–256** as the underlying hash function.
 
@@ -17,7 +17,7 @@ This structure allows:
 
 ---
 
-## 🛠️ Implementation Overview
+##  Implementation Overview
 
 This project focuses on:
 
@@ -34,7 +34,7 @@ This project focuses on:
 
 ---
 
-## 📂 Key Components
+##  Key Components
 
 - **Hash struct**: Represents a 256-bit hash and provides utility functions.  
 - **compute_hash**: Computes the SHA3–256 hash of input data.  
